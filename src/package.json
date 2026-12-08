@@ -16,7 +16,7 @@
     "typecheck": "node node_modules/@typescript/native/bin/tsc --noEmit --incremental false"
   },
   "dependencies": {
-    "@auth0/nextjs-auth0": "^4.30.0",
+    "@auth0/nextjs-auth0": "^4.33.0",
     "@materializecss/materialize": "^2.4.0",
     "@opentelemetry/api": "^1.9.1",
     "@opentelemetry/api-logs": "^0.223.0",
@@ -55,7 +55,7 @@
     "node-mocks-http": "^1.18.1",
     "postcss": "^8",
     "prettier": "3.9.10",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "ts-node": "^10.9.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
