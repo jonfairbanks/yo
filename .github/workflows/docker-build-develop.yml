@@ -31,6 +31,11 @@ jobs:
         with:
           node-version: "22.21.1"
 
+      - name: Upgrade npm to v11
+        run: cd "$RUNNER_TEMP" && npm install -g npm@11
+        env:
+          NPM_CONFIG_USERCONFIG: /dev/null
+
       - name: Install dependencies
         run: npm ci
         working-directory: src
@@ -54,6 +59,11 @@ jobs:
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22.21.1"
+
+      - name: Upgrade npm to v11
+        run: cd "$RUNNER_TEMP" && npm install -g npm@11
+        env:
+          NPM_CONFIG_USERCONFIG: /dev/null
 
       - name: Install dependencies
         run: npm ci
