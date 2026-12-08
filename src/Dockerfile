@@ -3,7 +3,7 @@ FROM node:22.23.5 AS deps
 ENV TERM=xterm
 WORKDIR /app
 COPY package.json package-lock.json .npmrc ./
-RUN npm ci
+RUN npm install --global npm@11 && npm ci
 
 FROM node:22.23.5 AS build
 
