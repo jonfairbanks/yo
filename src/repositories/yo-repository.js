@@ -43,7 +43,7 @@ export const updateAliasByLinkName = async ({ linkName, originalUrl }) => {
             Yo.findOneAndUpdate(
                 { linkName },
                 { $set: { originalUrl } },
-                { new: true }
+                { returnDocument: 'after' }
             ).lean()
     )
 }
